@@ -1,0 +1,96 @@
+{
+  "versions": [
+    {
+      "revision": 0,
+      "timestamp": "2026-07-04 14:33:20",
+      "message": "初始版本",
+      "file": "rev_000.docx",
+      "size_bytes": 36842
+    },
+    {
+      "revision": 1,
+      "timestamp": "2026-07-04 14:35:39",
+      "message": "回退到版本 rev_000",
+      "file": "rev_001.docx",
+      "size_bytes": 36842,
+      "restored_from": 0
+    },
+    {
+      "revision": 2,
+      "timestamp": "2026-07-04 14:39:44",
+      "message": "回退到版本 rev_000",
+      "file": "rev_002.docx",
+      "size_bytes": 26877,
+      "restored_from": 0
+    },
+    {
+      "revision": 3,
+      "timestamp": "2026-07-04 14:59:06",
+      "message": "测试1",
+      "file": "rev_003.docx",
+      "size_bytes": 26846
+    },
+    {
+      "revision": 4,
+      "timestamp": "2026-07-04 15:00:56",
+      "message": "添加第四章内容",
+      "file": "rev_004.docx",
+      "size_bytes": 26931
+    },
+    {
+      "revision": 5,
+      "timestamp": "2026-07-04 15:02:15",
+      "message": "修改第四章标题，修改数字字体为新罗马",
+      "file": "rev_005.docx",
+      "size_bytes": 27115
+    },
+    {
+      "revision": 6,
+      "timestamp": "2026-07-04 15:08:01",
+      "message": "回退到版本 rev_000",
+      "file": "rev_006.docx",
+      "size_bytes": 26877,
+      "restored_from": 0
+    },
+    {
+      "revision": 7,
+      "timestamp": "2026-07-04 15:08:29",
+      "message": "回退到版本 rev_005",
+      "file": "rev_007.docx",
+      "size_bytes": 27115,
+      "restored_from": 5
+    },
+    {
+      "revision": 8,
+      "timestamp": "2026-07-04 15:17:00",
+      "message": "回退到版本 rev_000",
+      "file": "rev_008.docx",
+      "size_bytes": 26877,
+      "restored_from": 0
+    },
+    {
+      "revision": 9,
+      "timestamp": "2026-07-04 15:18:15",
+      "message": "测试添加图片",
+      "file": "rev_009.docx",
+      "size_bytes": 39706
+    },
+    {
+      "revision": 10,
+      "timestamp": "2026-07-04 15:45:31",
+      "message": "初始版本 [mydoc]",
+      "file": "rev_010.docx",
+      "size_bytes": 31769,
+      "branch": "main",
+      "workspace": "mydoc"
+    }
+  ],
+  "branches": {
+    "测试1": {
+      "name": "测试1",
+      "created_from_rev": 0,
+      "created_time": "2026-07-04 15:37:15",
+      "head_revision": 0
+    }
+  }
+}
