@@ -216,7 +216,7 @@ class WordVCSApp:
         # 底部路径
         tk.Label(frame, text="workspace:", bg=BG_PANEL, fg=FG_MUTED,
                  font=("Microsoft YaHei UI", 8)).pack(anchor="w", padx=15)
-        tk.Label(frame, text=config.WORKSPACE_DIR, bg=BG_PANEL, fg=FG_MUTED,
+        tk.Label(frame, text=config.WORKSPACE_PARENT, bg=BG_PANEL, fg=FG_MUTED,
                  font=("Consolas", 8)).pack(anchor="w", padx=15, pady=(0, 5))
 
         self._append_log("WordVCS 就绪。请先点击 Checkout 初始化工作区。")
